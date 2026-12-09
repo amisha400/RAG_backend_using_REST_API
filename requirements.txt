@@ -1,0 +1,11 @@
+fastapi==0.165.2
+uvicorn
+python-multipart
+pydantic-settings
+email-validator
+sqlalchemy==2.0.36
+pypdf==6.17.0
+fastembed==0.9.1
+redis==8.2.0
+openai==3.66.0
+httpx
