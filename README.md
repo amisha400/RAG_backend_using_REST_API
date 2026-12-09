@@ -39,7 +39,7 @@ curl -X POST http://localhost:8000/chat -H "Content-Type: application/json" \
   -d '{"session_id": "u1", "message": "What is this document about?"}'
 
 curl -X POST http://localhost:8000/chat -H "Content-Type: application/json" \
-  -d '{"session_id": "u1", "message": "Book an interview. I am Asha, asha@example.com, 2027-01-15 at 14:00"}'
+  -d '{"session_id": "u1", "message": "Book an interview. I am Amisha, amisha@example.com, 2027-01-15 at 14:00"}'
 ```
 
 ## How it works
